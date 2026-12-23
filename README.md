@@ -9,7 +9,7 @@ Quickly generate boilerplate project structures.
 Clone the repository and build with CMake.
 
 ```Powershell
-git clone https://github.com/
+git clone https://github.com/hereini/boilerplate.git
 cd boilerplate
 
 cmake -B build/release -DCMAKE_BUILD_TYPE=Release
