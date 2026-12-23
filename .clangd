@@ -1,0 +1,36 @@
+CompileFlags:
+    CompilationDatabase: build/debug
+    Add: [-std=c++23]
+
+Diagnostics:
+    UnusedIncludes: Strict
+    MissingIncludes: Strict
+
+    ClangTidy:
+        Add:
+            - bugprone-*
+            - modernize-*
+            - performance-*
+            - readability-identifier-naming
+        Remove:
+            - modernize-use-trailing-return-type
+            - modernize-avoid-c-arrays
+            - bugprone-easily-swappable-parameters
+        CheckOptions:
+            readability-identifier-naming.FunctionCase: lower_case
+            readability-identifier-naming.VariableCase: lower_case
+            readability-identifier-naming.ClassCase: CamelCase
+            readability-identifier-naming.StructCase: CamelCase
+            readability-identifier-naming.EnumCase: CamelCase
+            readability-identifier-naming.TypeAliasCase: CamelCase
+            readability-identifier-naming.TypedefCase: CamelCase
+            readability-identifier-naming.NamespaceCase: CamelCase
+
+InlayHints:
+    Enabled: Yes
+    ParameterNames: Yes
+    DeducedTypes: Yes
+    Designators: Yes
+
+Hover:
+    ShowAKA: Yes
